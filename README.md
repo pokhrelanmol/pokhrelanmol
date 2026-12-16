@@ -1,51 +1,18 @@
 <div align="center">
-  <h1>Hi there, I'm 0xAnmol 👋</h1>
-  <p><b>Web3 Security Researcher, Developer & Co-Founder of <a href="https://stackwidesecurity.com/">Stackwide Security</a></b></p>
-  <p><i>Protecting onchain finance through rigorous smart contract security research, audits, and adversarial review.</i></p>
+  <h1>0xAnmol</h1>
+  <p><b>Smart Contract Auditor &amp; Full-Stack Developer</b></p>
+  <p>Co-founder of <a href="https://stackwidesecurity.com/">Stackwide Security</a> · <a href="https://stackwidesecurity.com/portfolio">Team portfolio</a></p>
 </div>
 
-### 🕵️‍♂️ About Me
+### About Me
 
-I'm a **Security Researcher**, **Developer**, and current **Co-Founder of [Stackwide Security](https://stackwidesecurity.com/)**, where I help protect onchain finance through deep protocol review, vulnerability research, and practical security engineering.
+I've spent over three years building and auditing DeFi protocols. At Stackwide Security, I help protect onchain finance by working with developers to fix security issues before launch.
 
-Before Stackwide Security, I worked with **[p2.market](https://p2.market/)** as a full-stack developer, building Web3 infrastructure, smart contract payment flows, and keeper systems for a P2P stablecoin ecommerce marketplace. I have also competed across leading audit platforms including Sherlock, Cantina, Immunefi, Code4rena, and CodeHawks. My focus is finding high-impact issues before they reach production, strengthening DeFi systems, and helping teams ship with more confidence.
+### Selected Work
 
-When I'm not auditing smart contracts or building in Web3, you'll probably find me outdoors enjoying some sports! 🏔️
-
-### 💼 Selected Experience & Development Work
-
-<table border="1">
-  <tr>
-    <th>Work</th>
-    <th>Role</th>
-    <th>Focus</th>
-    <th>Stack</th>
-  </tr>
-  <tr>
-    <td><a href="https://stackwidesecurity.com/">Stackwide Security</a></td>
-    <td>Co-Founder</td>
-    <td>Protecting onchain finance through smart contract audits, protocol security research, and adversarial review. <a href="https://stackwidesecurity.com/portfolio">Team portfolio</a></td>
-    <td>Solidity, Foundry, DeFi Security</td>
-  </tr>
-  <tr>
-    <td><a href="https://p2.market/">p2.market</a></td>
-    <td>Full-Stack Developer</td>
-    <td>Built full-stack product features, backend infrastructure, keeper systems, and smart contract-based payment flows for a P2P stablecoin ecommerce marketplace.</td>
-    <td>Solidity, TypeScript, Next.js, Prisma, PostgreSQL, BullMQ</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/pokhrelanmol/kilt-didcomm-chatapp">DIDComm Chat App</a></td>
-    <td>Hackathon Winner</td>
-    <td>Built a decentralized identity messaging app using KILT DID and the DIDComm messaging specification on Polkadot.</td>
-    <td>TypeScript, Node.js, ethers, KILT SDK</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/inedibleX/goat-trading/blob/main/audits/OxAnmol%20Audit%20Report.pdf">Goat Trading AMM</a></td>
-    <td>Security Auditor</td>
-    <td>Audited the AMM in parallel with active project development to help the team secure the protocol before launch.</td>
-    <td>Solidity, Foundry</td>
-  </tr>
-</table>
+- **[p2.market](https://p2.market/)** · Full-stack developer. Built stablecoin payment flows and a keeper system.
+- **[Goat Trading](https://github.com/inedibleX/goat-trading/blob/main/audits/OxAnmol%20Audit%20Report.pdf)** · Developer and internal auditor for the AMM.
+- **[DIDComm Chat](https://github.com/pokhrelanmol/kilt-didcomm-chatapp)** · Won a hackathon with a messaging app built on KILT and Polkadot.
 
 ### 🏆 Audit Portfolio
 
@@ -163,6 +130,30 @@ When I'm not auditing smart contracts or building in Web3, you'll probably find 
     <td>🎖️ 73rd</td>
     <td>Team (Stackwide Security)</td>
     <td><a href="https://codehawks.cyfrin.io/c/2025-02-raac/results?page=8">Link</a></td>
+  </tr>
+  <tr>
+    <td>Aero</td>
+    <td>Sherlock Audit Engine</td>
+    <td>$2,271</td>
+    <td>Not available</td>
+    <td>&mdash;</td>
+    <td>&mdash;</td>
+  </tr>
+  <tr>
+    <td>Kamino MetaVault</td>
+    <td>Sherlock Audit Engine</td>
+    <td>$457</td>
+    <td>Not available</td>
+    <td>&mdash;</td>
+    <td>&mdash;</td>
+  </tr>
+  <tr>
+    <td>Uniswap Audit Engine</td>
+    <td>Sherlock Audit Engine</td>
+    <td>$331</td>
+    <td>Not available</td>
+    <td>&mdash;</td>
+    <td>&mdash;</td>
   </tr>
 </table>
 
@@ -284,11 +275,32 @@ When I'm not auditing smart contracts or building in Web3, you'll probably find 
     <td>NDA</td>
   </tr>
   <tr>
+    <td>Wincent</td>
+    <td>Pashov Audit Group</td>
+    <td>Ethereum trading and MEV contracts (Solidity)</td>
+    <td>2026</td>
+    <td>&mdash;</td>
+  </tr>
+  <tr>
     <td>MultipliTokenClaim</td>
     <td>Shieldify</td>
     <td>ERC-20, Token Distribution / Claim Contracts</td>
     <td>Sep 2026</td>
     <td>NDA</td>
+  </tr>
+  <tr>
+    <td>PARE Yield</td>
+    <td>Pashov Audit Group</td>
+    <td>Fixed and floating yield (fix review)</td>
+    <td>Oct 2026</td>
+    <td><a href="https://github.com/pashov/audits/blob/master/team/pdf/Pare-security-review_2026-10-01.pdf">Report</a></td>
+  </tr>
+  <tr>
+    <td>Spectra</td>
+    <td>Pashov Audit Group</td>
+    <td>MetaVaults, OTC limit orders and router</td>
+    <td>Oct - Nov 2026</td>
+    <td><a href="https://github.com/pashov/audits/blob/master/team/pdf/Spectra-security-review_2026-10-27.pdf">Report</a></td>
   </tr>
 </table>
 
