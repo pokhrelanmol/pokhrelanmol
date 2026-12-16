@@ -6,7 +6,7 @@
 
 ### 🕵️‍♂️ About Me
 
-I've spent over three years building and auditing DeFi protocols. I co-founded [Stackwide Security](https://stackwidesecurity.com/) to help teams protect onchain funds without exhausting their runway. I've also worked with Pashov Audit Group on private reviews and competed in public audits of Uniswap v4 and Infrared.
+I've spent over three years building and auditing DeFi protocols. I co-founded [Stackwide Security](https://stackwidesecurity.com/) to protect onchain finance through smart contract audits. I've also worked with Pashov Audit Group on private reviews and competed in public audits of Uniswap v4 and Infrared.
 
 As a full-stack developer at [p2.market](https://p2.market/), I helped build stablecoin payment flows and a keeper system. At Goat Trading, I worked on the AMM as both a developer and an internal auditor. That experience shapes how I explain risks and recommend fixes that fit the way a protocol works.
 
