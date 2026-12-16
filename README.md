@@ -1,18 +1,47 @@
 <div align="center">
-  <h1>0xAnmol</h1>
-  <p><b>Smart Contract Auditor &amp; Full-Stack Developer</b></p>
-  <p>Co-founder of <a href="https://stackwidesecurity.com/">Stackwide Security</a> · <a href="https://stackwidesecurity.com/portfolio">Team portfolio</a></p>
+  <h1>Hi there, I'm 0xAnmol 👋</h1>
+  <p><b>Web3 Security Researcher, Developer & Co-Founder of <a href="https://stackwidesecurity.com/">Stackwide Security</a></b></p>
+  <p><i>Protecting onchain finance through rigorous smart contract security research, audits, and adversarial review.</i></p>
 </div>
 
-### About Me
+### 🕵️‍♂️ About Me
 
-I've spent over three years building and auditing DeFi protocols. At Stackwide Security, I help protect onchain finance by working with developers to fix security issues before launch.
+I've spent over three years building and auditing DeFi protocols. My work spans stablecoin payments and keeper systems at [p2.market](https://p2.market/) and security reviews of protocols like Uniswap v4 and Infrared.
 
-### Selected Work
+### 💼 Selected Experience & Development Work
 
-- **[p2.market](https://p2.market/)** · Full-stack developer. Built stablecoin payment flows and a keeper system.
-- **[Goat Trading](https://github.com/inedibleX/goat-trading/blob/main/audits/OxAnmol%20Audit%20Report.pdf)** · Developer and internal auditor for the AMM.
-- **[DIDComm Chat](https://github.com/pokhrelanmol/kilt-didcomm-chatapp)** · Won a hackathon with a messaging app built on KILT and Polkadot.
+<table border="1">
+  <tr>
+    <th>Work</th>
+    <th>Role</th>
+    <th>Focus</th>
+    <th>Stack</th>
+  </tr>
+  <tr>
+    <td><a href="https://stackwidesecurity.com/">Stackwide Security</a></td>
+    <td>Co-Founder</td>
+    <td>Protecting onchain finance through smart contract audits, protocol security research, and adversarial review. <a href="https://stackwidesecurity.com/portfolio">Team portfolio</a></td>
+    <td>Solidity, Foundry, DeFi Security</td>
+  </tr>
+  <tr>
+    <td><a href="https://p2.market/">p2.market</a></td>
+    <td>Full-Stack Developer</td>
+    <td>Built full-stack product features, backend infrastructure, keeper systems, and smart contract-based payment flows for a P2P stablecoin ecommerce marketplace.</td>
+    <td>Solidity, TypeScript, Next.js, Prisma, PostgreSQL, BullMQ</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/pokhrelanmol/kilt-didcomm-chatapp">DIDComm Chat App</a></td>
+    <td>Hackathon Winner</td>
+    <td>Built a decentralized identity messaging app using KILT DID and the DIDComm messaging specification on Polkadot.</td>
+    <td>TypeScript, Node.js, ethers, KILT SDK</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/inedibleX/goat-trading/blob/main/audits/OxAnmol%20Audit%20Report.pdf">Goat Trading AMM</a></td>
+    <td>Security Auditor</td>
+    <td>Audited the AMM in parallel with active project development to help the team secure the protocol before launch.</td>
+    <td>Solidity, Foundry</td>
+  </tr>
+</table>
 
 ### 🏆 Audit Portfolio
 
