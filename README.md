@@ -308,7 +308,7 @@ As a full-stack developer at [p2.market](https://p2.market/), I helped build sta
     <td>$2,271</td>
     <td>Not available</td>
     <td>Solo</td>
-    <td>&mdash;</td>
+    <td>NDA</td>
   </tr>
   <tr>
     <td>Kamino MetaVault</td>
@@ -316,7 +316,7 @@ As a full-stack developer at [p2.market](https://p2.market/), I helped build sta
     <td>$457</td>
     <td>Not available</td>
     <td>Team (Stackwide Security)</td>
-    <td>&mdash;</td>
+    <td>NDA</td>
   </tr>
   <tr>
     <td>Uniswap v4 Margin Trading</td>
@@ -324,7 +324,7 @@ As a full-stack developer at [p2.market](https://p2.market/), I helped build sta
     <td>$331</td>
     <td>Not available</td>
     <td>Team (Stackwide Security)</td>
-    <td>&mdash;</td>
+    <td>NDA</td>
   </tr>
 </table>
 
