@@ -323,7 +323,7 @@ As a full-stack developer at [p2.market](https://p2.market/), I helped build sta
     <td><a href="https://docs.sherlock.xyz/audit-engine/for-participants">Sherlock Audit Engine</a></td>
     <td>$331</td>
     <td>Not available</td>
-    <td>&mdash;</td>
+    <td>Team (Stackwide Security)</td>
     <td>&mdash;</td>
   </tr>
 </table>
