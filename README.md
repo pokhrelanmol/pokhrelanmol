@@ -147,6 +147,13 @@ As a full-stack developer at [p2.market](https://p2.market/), I helped build sta
     <td><a href="https://github.com/pashov/audits/blob/master/team/pdf/Pare-security-review_2026-10-01.pdf">Report</a></td>
   </tr>
   <tr>
+    <td>Zama</td>
+    <td>B1612 (formerly Burrasec)</td>
+    <td>Confidential DeFi, FHEVM, Vaults &amp; Incentives</td>
+    <td>Oct 2026</td>
+    <td>NDA</td>
+  </tr>
+  <tr>
     <td>Spectra</td>
     <td>Pashov Audit Group</td>
     <td>MetaVaults, OTC limit orders and router</td>
