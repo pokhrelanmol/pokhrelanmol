@@ -6,7 +6,9 @@
 
 ### 🕵️‍♂️ About Me
 
-I've spent over three years building and auditing DeFi protocols. My work spans stablecoin payments and keeper systems at [p2.market](https://p2.market/) and security reviews of protocols like Uniswap v4 and Infrared.
+I've spent over three years building and auditing DeFi protocols. I co-founded [Stackwide Security](https://stackwidesecurity.com/) to help teams protect onchain funds without exhausting their runway. I've also worked with Pashov Audit Group on private reviews and competed in public audits of Uniswap v4 and Infrared.
+
+As a full-stack developer at [p2.market](https://p2.market/), I helped build stablecoin payment flows and a keeper system. At Goat Trading, I worked on the AMM as both a developer and an internal auditor. That experience shapes how I explain risks and recommend fixes that fit the way a protocol works.
 
 ### 🔒 Private Audits
 
@@ -150,6 +152,34 @@ I've spent over three years building and auditing DeFi protocols. My work spans 
     <td>MetaVaults, OTC limit orders and router</td>
     <td>Oct - Nov 2026</td>
     <td><a href="https://github.com/pashov/audits/blob/master/team/pdf/Spectra-security-review_2026-10-27.pdf">Report</a></td>
+  </tr>
+  <tr>
+    <td>Spark</td>
+    <td>Pashov Audit Group</td>
+    <td>Spark Prime Vault and SparkLend</td>
+    <td>Oct - Nov 2026</td>
+    <td>NDA</td>
+  </tr>
+  <tr>
+    <td>Tensora</td>
+    <td>Pashov Audit Group</td>
+    <td>TAO Intents (Solidity)</td>
+    <td>Nov 2026</td>
+    <td>NDA</td>
+  </tr>
+  <tr>
+    <td>Token Logic</td>
+    <td>Pashov Audit Group</td>
+    <td>Asset and liability management (Solidity)</td>
+    <td>Nov 2026</td>
+    <td>NDA</td>
+  </tr>
+  <tr>
+    <td>Kittenswap</td>
+    <td>Pashov Audit Group</td>
+    <td>Automated market maker and voting contracts (Solidity)</td>
+    <td>Nov - Dec 2026</td>
+    <td>NDA</td>
   </tr>
 </table>
 
