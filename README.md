@@ -304,23 +304,23 @@ As a full-stack developer at [p2.market](https://p2.market/), I helped build sta
   </tr>
   <tr>
     <td>Aero</td>
-    <td>Sherlock Audit Engine</td>
+    <td><a href="https://docs.sherlock.xyz/audit-engine/for-participants">Sherlock Audit Engine</a></td>
     <td>$2,271</td>
     <td>Not available</td>
-    <td>&mdash;</td>
+    <td>Solo</td>
     <td>&mdash;</td>
   </tr>
   <tr>
     <td>Kamino MetaVault</td>
-    <td>Sherlock Audit Engine</td>
+    <td><a href="https://docs.sherlock.xyz/audit-engine/for-participants">Sherlock Audit Engine</a></td>
     <td>$457</td>
     <td>Not available</td>
-    <td>&mdash;</td>
+    <td>Team (Stackwide Security)</td>
     <td>&mdash;</td>
   </tr>
   <tr>
-    <td>Uniswap Audit Engine</td>
-    <td>Sherlock Audit Engine</td>
+    <td>Uniswap v4 Margin Trading</td>
+    <td><a href="https://docs.sherlock.xyz/audit-engine/for-participants">Sherlock Audit Engine</a></td>
     <td>$331</td>
     <td>Not available</td>
     <td>&mdash;</td>
