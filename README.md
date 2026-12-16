@@ -8,186 +8,6 @@
 
 I've spent over three years building and auditing DeFi protocols. My work spans stablecoin payments and keeper systems at [p2.market](https://p2.market/) and security reviews of protocols like Uniswap v4 and Infrared.
 
-### 💼 Selected Experience & Development Work
-
-<table border="1">
-  <tr>
-    <th>Work</th>
-    <th>Role</th>
-    <th>Focus</th>
-    <th>Stack</th>
-  </tr>
-  <tr>
-    <td><a href="https://stackwidesecurity.com/">Stackwide Security</a></td>
-    <td>Co-Founder</td>
-    <td>Protecting onchain finance through smart contract audits, protocol security research, and adversarial review. <a href="https://stackwidesecurity.com/portfolio">Team portfolio</a></td>
-    <td>Solidity, Foundry, DeFi Security</td>
-  </tr>
-  <tr>
-    <td><a href="https://p2.market/">p2.market</a></td>
-    <td>Full-Stack Developer</td>
-    <td>Built full-stack product features, backend infrastructure, keeper systems, and smart contract-based payment flows for a P2P stablecoin ecommerce marketplace.</td>
-    <td>Solidity, TypeScript, Next.js, Prisma, PostgreSQL, BullMQ</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/pokhrelanmol/kilt-didcomm-chatapp">DIDComm Chat App</a></td>
-    <td>Hackathon Winner</td>
-    <td>Built a decentralized identity messaging app using KILT DID and the DIDComm messaging specification on Polkadot.</td>
-    <td>TypeScript, Node.js, ethers, KILT SDK</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/inedibleX/goat-trading/blob/main/audits/OxAnmol%20Audit%20Report.pdf">Goat Trading AMM</a></td>
-    <td>Security Auditor</td>
-    <td>Audited the AMM in parallel with active project development to help the team secure the protocol before launch.</td>
-    <td>Solidity, Foundry</td>
-  </tr>
-</table>
-
-### 🏆 Audit Portfolio
-
-*Only contests with confirmed findings and on-chain rewards are listed.*
-
-<table border="1">
-  <tr>
-    <th>Protocol</th>
-    <th>Platform</th>
-    <th>Reward</th>
-    <th>Rank</th>
-    <th>Team/Solo</th>
-    <th>Leaderboard/Report</th>
-  </tr>
-  <tr>
-    <td>Intuition</td>
-    <td>Code4rena</td>
-    <td>$340</td>
-    <td>🎖️ 4th</td>
-    <td>Solo</td>
-    <td><a href="https://code4rena.com/audits/2026-03-intuition">Link</a></td>
-  </tr>
-  <tr>
-    <td>Velvet v4</td>
-    <td>Cantina</td>
-    <td>$4,647</td>
-    <td>🎖️ 5th</td>
-    <td>Team (Stackwide Security)</td>
-    <td><a href="https://cantina.xyz/code/8cf9c7a0-a7a6-446a-8577-1e2c254eb5a8/overview/leaderboard">Link</a></td>
-  </tr>
-  <tr>
-    <td>Infrared-contracts</td>
-    <td>Cantina</td>
-    <td>$12,157</td>
-    <td>🎖️ 6th</td>
-    <td>Team (Stackwide Security)</td>
-    <td><a href="https://cantina.xyz/code/ac5f64e6-3bf2-4269-bbb0-4bcd70425a1d/overview/leaderboard">Link</a></td>
-  </tr>
-  <tr>
-    <td>Alchemix Governance (VeALCX)</td>
-    <td>Immunefi</td>
-    <td>$7,364</td>
-    <td>🎖️ 7th</td>
-    <td>Solo</td>
-    <td><a href="https://immunefi.com/audit-competition/alchemix-boost/leaderboard/#top">Link</a></td>
-  </tr>
-  <tr>
-    <td>Folks Finance Cross chain lending</td>
-    <td>Immunefi</td>
-    <td>$4,004</td>
-    <td>🎖️ 8th</td>
-    <td>Solo</td>
-    <td><a href="https://immunefi.com/audit-competition/folksfinance-boost/leaderboard/#top">Link</a></td>
-  </tr>
-  <tr>
-    <td>MagicSea</td>
-    <td>Sherlock</td>
-    <td>$550</td>
-    <td>🎖️ 10th</td>
-    <td>Solo</td>
-    <td><a href="https://audits.sherlock.xyz/contests/437/leaderboard">Link</a></td>
-  </tr>
-  <tr>
-    <td>Symmio, Staking and Vesting</td>
-    <td>Sherlock</td>
-    <td>$68.35</td>
-    <td>🎖️ 10th</td>
-    <td>Team (Stackwide Security)</td>
-    <td><a href="https://audits.sherlock.xyz/contests/838">Link</a></td>
-  </tr>
-  <tr>
-    <td>Flare / FAssets</td>
-    <td>Immunefi</td>
-    <td>$3,200</td>
-    <td>🎖️ 12th</td>
-    <td>Team (ni8mare)</td>
-    <td><a href="https://immunefi.com/audit-competition/audit-comp-flare-fassets/leaderboard/#top">Link</a></td>
-  </tr>
-  <tr>
-    <td>Uniswap v4</td>
-    <td>Cantina</td>
-    <td>$8,628</td>
-    <td>🎖️ 14th</td>
-    <td>Team (Smart Shield Security)</td>
-    <td><a href="https://cantina.xyz/code/e2cf6906-ec8b-4c78-a585-74ac90615659/overview/leaderboard">Link</a></td>
-  </tr>
-  <tr>
-    <td>ZetaChain</td>
-    <td>Cantina</td>
-    <td>$2,135</td>
-    <td>🎖️ 17th</td>
-    <td>Team (Win Sec)</td>
-    <td><a href="https://cantina.xyz/code/80a33cf0-ad69-4163-a269-d27756aacb5e/overview/leaderboard">Link</a></td>
-  </tr>
-  <tr>
-    <td>Teller Finance</td>
-    <td>Sherlock</td>
-    <td>$153</td>
-    <td>🎖️ 21st</td>
-    <td>Solo</td>
-    <td><a href="https://audits.sherlock.xyz/contests/295/leaderboard">Link</a></td>
-  </tr>
-  <tr>
-    <td>Alchemix Transmuter</td>
-    <td>CodeHawks</td>
-    <td>$269</td>
-    <td>🎖️ 30th</td>
-    <td>Solo</td>
-    <td><a href="https://codehawks.cyfrin.io/c/2024-12-alchemix/results?page=3">Link</a></td>
-  </tr>
-  <tr>
-    <td>RAAC Core Contracts</td>
-    <td>CodeHawks</td>
-    <td>$313</td>
-    <td>🎖️ 73rd</td>
-    <td>Team (Stackwide Security)</td>
-    <td><a href="https://codehawks.cyfrin.io/c/2025-02-raac/results?page=8">Link</a></td>
-  </tr>
-  <tr>
-    <td>Aero</td>
-    <td>Sherlock Audit Engine</td>
-    <td>$2,271</td>
-    <td>Not available</td>
-    <td>&mdash;</td>
-    <td>&mdash;</td>
-  </tr>
-  <tr>
-    <td>Kamino MetaVault</td>
-    <td>Sherlock Audit Engine</td>
-    <td>$457</td>
-    <td>Not available</td>
-    <td>&mdash;</td>
-    <td>&mdash;</td>
-  </tr>
-  <tr>
-    <td>Uniswap Audit Engine</td>
-    <td>Sherlock Audit Engine</td>
-    <td>$331</td>
-    <td>Not available</td>
-    <td>&mdash;</td>
-    <td>&mdash;</td>
-  </tr>
-</table>
-
-<!-- More audits will be added here -->
-
 ### 🔒 Private Audits
 
 <table border="1">
@@ -335,6 +155,151 @@ I've spent over three years building and auditing DeFi protocols. My work spans 
 
 <!-- More private audits will be added here -->
 
+### 🏆 Audit Contest Portfolio
+
+*Only contests with confirmed findings and on-chain rewards are listed.*
+
+<table border="1">
+  <tr>
+    <th>Protocol</th>
+    <th>Platform</th>
+    <th>Reward</th>
+    <th>Rank</th>
+    <th>Team/Solo</th>
+    <th>Leaderboard/Report</th>
+  </tr>
+  <tr>
+    <td>Intuition</td>
+    <td>Code4rena</td>
+    <td>$340</td>
+    <td>🎖️ 4th</td>
+    <td>Solo</td>
+    <td><a href="https://code4rena.com/audits/2026-03-intuition">Link</a></td>
+  </tr>
+  <tr>
+    <td>Velvet v4</td>
+    <td>Cantina</td>
+    <td>$4,647</td>
+    <td>🎖️ 5th</td>
+    <td>Team (Stackwide Security)</td>
+    <td><a href="https://cantina.xyz/code/8cf9c7a0-a7a6-446a-8577-1e2c254eb5a8/overview/leaderboard">Link</a></td>
+  </tr>
+  <tr>
+    <td>Infrared-contracts</td>
+    <td>Cantina</td>
+    <td>$12,157</td>
+    <td>🎖️ 6th</td>
+    <td>Team (Stackwide Security)</td>
+    <td><a href="https://cantina.xyz/code/ac5f64e6-3bf2-4269-bbb0-4bcd70425a1d/overview/leaderboard">Link</a></td>
+  </tr>
+  <tr>
+    <td>Alchemix Governance (VeALCX)</td>
+    <td>Immunefi</td>
+    <td>$7,364</td>
+    <td>🎖️ 7th</td>
+    <td>Solo</td>
+    <td><a href="https://immunefi.com/audit-competition/alchemix-boost/leaderboard/#top">Link</a></td>
+  </tr>
+  <tr>
+    <td>Folks Finance Cross chain lending</td>
+    <td>Immunefi</td>
+    <td>$4,004</td>
+    <td>🎖️ 8th</td>
+    <td>Solo</td>
+    <td><a href="https://immunefi.com/audit-competition/folksfinance-boost/leaderboard/#top">Link</a></td>
+  </tr>
+  <tr>
+    <td>MagicSea</td>
+    <td>Sherlock</td>
+    <td>$550</td>
+    <td>🎖️ 10th</td>
+    <td>Solo</td>
+    <td><a href="https://audits.sherlock.xyz/contests/437/leaderboard">Link</a></td>
+  </tr>
+  <tr>
+    <td>Symmio, Staking and Vesting</td>
+    <td>Sherlock</td>
+    <td>$68.35</td>
+    <td>🎖️ 10th</td>
+    <td>Team (Stackwide Security)</td>
+    <td><a href="https://audits.sherlock.xyz/contests/838">Link</a></td>
+  </tr>
+  <tr>
+    <td>Flare / FAssets</td>
+    <td>Immunefi</td>
+    <td>$3,200</td>
+    <td>🎖️ 12th</td>
+    <td>Team (ni8mare)</td>
+    <td><a href="https://immunefi.com/audit-competition/audit-comp-flare-fassets/leaderboard/#top">Link</a></td>
+  </tr>
+  <tr>
+    <td>Uniswap v4</td>
+    <td>Cantina</td>
+    <td>$8,628</td>
+    <td>🎖️ 14th</td>
+    <td>Team (Smart Shield Security)</td>
+    <td><a href="https://cantina.xyz/code/e2cf6906-ec8b-4c78-a585-74ac90615659/overview/leaderboard">Link</a></td>
+  </tr>
+  <tr>
+    <td>ZetaChain</td>
+    <td>Cantina</td>
+    <td>$2,135</td>
+    <td>🎖️ 17th</td>
+    <td>Team (Win Sec)</td>
+    <td><a href="https://cantina.xyz/code/80a33cf0-ad69-4163-a269-d27756aacb5e/overview/leaderboard">Link</a></td>
+  </tr>
+  <tr>
+    <td>Teller Finance</td>
+    <td>Sherlock</td>
+    <td>$153</td>
+    <td>🎖️ 21st</td>
+    <td>Solo</td>
+    <td><a href="https://audits.sherlock.xyz/contests/295/leaderboard">Link</a></td>
+  </tr>
+  <tr>
+    <td>Alchemix Transmuter</td>
+    <td>CodeHawks</td>
+    <td>$269</td>
+    <td>🎖️ 30th</td>
+    <td>Solo</td>
+    <td><a href="https://codehawks.cyfrin.io/c/2024-12-alchemix/results?page=3">Link</a></td>
+  </tr>
+  <tr>
+    <td>RAAC Core Contracts</td>
+    <td>CodeHawks</td>
+    <td>$313</td>
+    <td>🎖️ 73rd</td>
+    <td>Team (Stackwide Security)</td>
+    <td><a href="https://codehawks.cyfrin.io/c/2025-02-raac/results?page=8">Link</a></td>
+  </tr>
+  <tr>
+    <td>Aero</td>
+    <td>Sherlock Audit Engine</td>
+    <td>$2,271</td>
+    <td>Not available</td>
+    <td>&mdash;</td>
+    <td>&mdash;</td>
+  </tr>
+  <tr>
+    <td>Kamino MetaVault</td>
+    <td>Sherlock Audit Engine</td>
+    <td>$457</td>
+    <td>Not available</td>
+    <td>&mdash;</td>
+    <td>&mdash;</td>
+  </tr>
+  <tr>
+    <td>Uniswap Audit Engine</td>
+    <td>Sherlock Audit Engine</td>
+    <td>$331</td>
+    <td>Not available</td>
+    <td>&mdash;</td>
+    <td>&mdash;</td>
+  </tr>
+</table>
+
+<!-- More audits will be added here -->
+
 ### 🎯 Bug Bounties
 
 <table border="1">
@@ -347,6 +312,41 @@ I've spent over three years building and auditing DeFi protocols. My work spans 
     <td><a href="https://www.orionfinance.ai/blog/stress-testing-the-orion-protocol-a-private-security-research-program">Orion Finance</a></td>
     <td>NDA</td>
     <td><a href="https://github.com/OrionFinanceAI/protocol/blob/main/audits/2026-07-14-orion-finance-security-report.pdf">Report</a></td>
+  </tr>
+</table>
+
+### 💼 Selected Experience & Development Work
+
+<table border="1">
+  <tr>
+    <th>Work</th>
+    <th>Role</th>
+    <th>Focus</th>
+    <th>Stack</th>
+  </tr>
+  <tr>
+    <td><a href="https://stackwidesecurity.com/">Stackwide Security</a></td>
+    <td>Co-Founder</td>
+    <td>Protecting onchain finance through smart contract audits, protocol security research, and adversarial review. <a href="https://stackwidesecurity.com/portfolio">Team portfolio</a></td>
+    <td>Solidity, Foundry, DeFi Security</td>
+  </tr>
+  <tr>
+    <td><a href="https://p2.market/">p2.market</a></td>
+    <td>Full-Stack Developer</td>
+    <td>Built full-stack product features, backend infrastructure, keeper systems, and smart contract-based payment flows for a P2P stablecoin ecommerce marketplace.</td>
+    <td>Solidity, TypeScript, Next.js, Prisma, PostgreSQL, BullMQ</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/pokhrelanmol/kilt-didcomm-chatapp">DIDComm Chat App</a></td>
+    <td>Hackathon Winner</td>
+    <td>Built a decentralized identity messaging app using KILT DID and the DIDComm messaging specification on Polkadot.</td>
+    <td>TypeScript, Node.js, ethers, KILT SDK</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/inedibleX/goat-trading/blob/main/audits/OxAnmol%20Audit%20Report.pdf">Goat Trading AMM</a></td>
+    <td>Security Auditor</td>
+    <td>Audited the AMM in parallel with active project development to help the team secure the protocol before launch.</td>
+    <td>Solidity, Foundry</td>
   </tr>
 </table>
 
